@@ -1,7 +1,7 @@
 ## Geppetto 4.0.0
 
 * Rebranding. All Cloudsmith is now Puppetlabs
-* Project moved on GitHub from cloudsmith/geppetto to puppetlabs/geppetto (all issues reference old issue tracker)
+* Project moved on GitHub from cloudsmith/geppetto to puppetlabs/geppetto (all issues references the old issue tracker)
 * New PuppetDB integration feature
 * Bug fixes related to Modulefile/metadata.json editing (Issues #532, #537, #545, 552)
 * Bug fix related to bundle conflicts (Issues #533, #534)
