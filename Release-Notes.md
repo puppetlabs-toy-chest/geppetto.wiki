@@ -1,4 +1,4 @@
-## Geppetto 4.0.0
+## Geppetto 4.0.0-R201310140657
 
 * Rebranding. All Cloudsmith is now Puppetlabs
 * Project moved on GitHub from cloudsmith/geppetto to puppetlabs/geppetto (all issues references the old issue tracker)
