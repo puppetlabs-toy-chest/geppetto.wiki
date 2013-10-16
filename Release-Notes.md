@@ -1,3 +1,12 @@
+## Geppetto 4.0.0
+
+* Rebranding. All Cloudsmith is now Puppetlabs
+* New PuppetDB integration feature
+* Bug fixes related to Modulefile/metadata.json editing (Issues #532, #537, #545, 552)
+* Bug fix related to bundle conflicts (Issues #533, #534)
+* Metadata.json missing empty entries (Issue #536)
+* Support for eclipse proxy settings when connecting to the forge (Issue 539)
+
 ## Geppetto 3.2.1
 
 * Bug fixes related to startup (Issues #530, #531)
