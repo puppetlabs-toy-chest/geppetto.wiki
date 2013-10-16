@@ -1,3 +1,8 @@
+## Geppetto 3.2.1
+
+* Bug fixes related to startup (Issues #530, #531)
+* Bug fix parser error for combinations of numbers and '.' (Issue #529)
+
 ## Geppetto 3.2.0-R201307041307
 
 * Support for Puppet 3.2, including --parser future (iteration, lambdas)
