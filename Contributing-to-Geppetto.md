@@ -76,7 +76,7 @@ If all you want to do is to run/debug what was built you do not need to perform 
 
 <a name="build-product"/>
 ## Building the Geppetto Product
-The Eclipse workspace build and self hosting will allow you to edit/debug/test the product, but it will not build an installable result. Also, when you are running in self hosted mode, you will not see any issues related to the Geppetto product configuration. If you have made any substantial changes (esp. adding bundles/jars) or modified any of the product related settings, it is recommended to test the installable product itself before submitting patches/pull requests.
+The Eclipse workspace build and self-hosting will allow you to edit/debug/test the product, but it will not build an installable result. Also, when you are running in self-hosted mode, you will not see any issues related to the Geppetto product configuration. If you have made any substantial changes (esp. adding bundles/jars) or modified any of the product related settings, it is recommended to test the installable product itself before submitting patches/pull requests.
 
 The product build will produce a zip file that when unzipped will contain a runnable Geppetto.
 
@@ -158,7 +158,7 @@ If you followed the basic installation instructions above, the execution of the 
 
 You may want to create a different configuration if:
 
-* you are going to be making several contributions and work on them in parallell
+* you are going to be making several contributions and work on them in parallel
 * you want to work with a clone of your fork
 * you want to conveniently collaborate with others in your fork
 
