@@ -2,7 +2,7 @@
 
 ## Download
 ### ready to run
-You can download Geppetto as ready to run .zip files from [Geppetto Downloads](https://downloads.puppetlabs.com/geppetto/downloads)
+You can download Geppetto as ready to run .zip files from [Geppetto Downloads](https://downloads.puppetlabs.com/geppetto/4.x)
 
 ### Alternative : install Eclipse plugins
 If you want to install Geppetto into your Eclipse IDE, you can do so by giving the Eclipse update manager this repository URL: `https://downloads.puppetlabs.com/geppetto/updates`
